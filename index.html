@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ARQUITECTURA DE SOFTWARE</title>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="./assets//css/styles.css" />
+    <link rel="shortcut icon" href="assets/img/login.jpg" type="image/x-icon" />
+  </head>
+  <body>
+    <!-- #region ENCABEZADO -->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="#" class="nav__logo">
+          <img
+            src="assets/img/LogoUpla2-DdpDj6DU.png"
+            alt=""
+            class="nav__logo-img"
+          />
+          David E. Palomino Meza
+        </a>
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="#home" class="nav__link active-link">Inicio</a>
+            </li>
+            <li class="nav__item">
+              <a href="#menu" class="nav__link">Areas</a>
+            </li>
+            <li class="nav__item">
+              <a href="#about" class="nav__link">Sobre Mi</a>
+            </li>
+            <li class="nav__item">
+              <a href="#trick" class="nav__link">Herramientas</a>
+            </li>
+            <li class="nav__item">
+              <a href="#new" class="nav__link">Nuevo</a>
+            </li>
+            <li class="nav__item">
+              <a href="#regis" class="nav__link">Registrar</a>
+            </li>
+
+            <div class="icons">
+              <div class="fas fa-search" id="search-btn"></div>
+              <div class="fas fa-shopping-cart" id="cart-btn"></div>
+              <div class="fas fa-bars" id="menu-btn"></div>
+            </div>
+
+            <div class="search-form">
+              <input
+                type="search"
+                id="search-box"
+                placeholder="search here..."
+              />
+              <label for="search-box" class="fas fa-search"></label>
+            </div>
+          </ul>
+        </div>
+        <div class="nav__toggle" id="nav-toggle">
+          <i class="bx bx-grid-alt"></i>
+        </div>
+      </nav>
+    </header>
+    <!-- #endregion -->
+    <!-- #region Principal-->
+    <main class="main">
+      <!--Menu inicial-->
+      <section class="home container" id="home">
+        <div class="swiper home-swiper">
+          <div class="swiper-wrapper">
+            <!--1 2 3-->
+            <section class="swiper-slide">
+              <div class="home__content grid">
+                <div class="home__group">
+                  <img
+                    src="assets/img/Ing_sistemas.jpg"
+                    alt=""
+                    class="home__img"
+                  />
+                  <div class="home__indicator"></div>
+
+                  <div class="home__details-img">
+                    <h4 class="home__details-title">Ingeniería de Sistemas</h4>
+                    <span class="home__details-subtitle">
+                      Innovación y tecnología al alcance de tus manos</span
+                    >
+                  </div>
+                </div>
+
+                <div class="home__data">
+                  <h3 class="home__subtitle">
+                    #1 Soluciones en Transformación Digital
+                  </h3>
+                  <h1 class="home__title">Sistemas Inteligentes<br /></h1>
+                  <p class="home__description">
+                    Porque eres visionario, porque buscas optimizar procesos y
+                    porque quieres marcar la diferencia en el mundo digital.
+                    Nuestra plataforma de Ingeniería de Sistemas te ofrece
+                    herramientas, proyectos y recursos para que desarrolles tu
+                    máximo potencial tecnológico.
+                  </p>
+
+                  <div class="home__buttons">
+                    <a href="datos/index.html" class="button">
+                      Explorar proyectos</a
+                    >
+                    <a href="#" class="button--link button--flex">
+                      Conocer más
+                      <i class="bx bx-right-arrow-alt button__icon"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section class="swiper-slide">
+              <div class="home__content grid">
+                <div class="home__group">
+                  <img
+                    src="assets/img/ingenieria-de-sistemas.webp"
+                    alt=""
+                    class="home__img"
+                  />
+                  <div class="home__indicator"></div>
+
+                  <div class="home__details-img">
+                    <h4 class="home__details-title">Inteligencia Artificial</h4>
+                    <span class="home__details-subtitle">
+                      La innovación que transforma el futuro</span
+                    >
+                  </div>
+                </div>
+
+                <div class="home__data">
+                  <h3 class="home__subtitle">
+                    #2 Proyectos de IA y Machine Learning
+                  </h3>
+                  <h1 class="home__title">Sistemas Inteligentes<br /></h1>
+                  <p class="home__description">
+                    Explora aplicaciones de la inteligencia artificial en
+                    Ingeniería de Sistemas: desde redes neuronales hasta big
+                    data. Diseña proyectos innovadores y da el siguiente paso en
+                    la transformación tecnológica.
+                  </p>
+
+                  <div class="home__buttons">
+                    <a href="datos/index.html" class="button">Explorar IA</a>
+                    <a href="#" class="button--link button--flex">
+                      Ver casos de éxito
+                      <i class="bx bx-right-arrow-alt button__icon"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section class="swiper-slide">
+              <div class="home__content grid">
+                <div class="home__group">
+                  <img
+                    src="assets/img/MicrosoftTeams-image__35_.png"
+                    alt=""
+                    class="home__img"
+                  />
+                  <div class="home__indicator"></div>
+
+                  <div class="home__details-img">
+                    <h4 class="home__details-title">Ciberseguridad</h4>
+                    <span class="home__details-subtitle"
+                      >Protege tus datos y mantén la confianza digital</span
+                    >
+                  </div>
+                </div>
+
+                <div class="home__data">
+                  <h3 class="home__subtitle">
+                    #3 Defensa contra amenazas digitales
+                  </h3>
+                  <h1 class="home__title">Seguridad Avanzada<br /></h1>
+                  <p class="home__description">
+                    Porque la información es el recurso más valioso, ofrecemos
+                    soluciones y herramientas de seguridad informática. Aprende,
+                    implementa y asegura tus proyectos con prácticas de
+                    ciberseguridad actualizadas.
+                  </p>
+
+                  <div class="home__buttons">
+                    <a href="datos/index.html" class="button">Iniciar ahora</a>
+                    <a href="#" class="button--link button--flex">
+                      Más información
+                      <i class="bx bx-right-arrow-alt button__icon"></i
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </section>
+      <!--Categirias-->
+      <section class="section category" id="menu">
+        <h2 class="section__title">Áreas de Ingeniería de Sistemas<br /></h2>
+
+        <div class="category__container container grid">
+          <div class="category__data">
+            <img
+              src="assets/img/Desarrollo de Software.png"
+              alt=""
+              class="category__img"
+            />
+            <h3 class="category__title">Desarrollo de Software</h3>
+            <p class="category__description">
+              Crea aplicaciones innovadoras y soluciones digitales a medida
+            </p>
+          </div>
+
+          <div class="category__data">
+            <img
+              src="assets/img/Redes y Comunicaciones.jpg"
+              alt=""
+              class="category__img"
+            />
+            <h3 class="category__title">Redes y Comunicaciones</h3>
+            <p class="category__description">
+              Conecta el mundo con infraestructuras seguras y eficientes
+            </p>
+          </div>
+
+          <div class="category__data">
+            <img
+              src="assets/img/Base de Datos.png"
+              alt=""
+              class="category__img"
+            />
+            <h3 class="category__title">Base de Datos</h3>
+            <p class="category__description">
+              Gestiona, organiza y analiza información de manera eficiente
+            </p>
+          </div>
+        </div>
+      </section>
+      <!--Acerca de-->
+      <section class="section about" id="about">
+        <div class="about__container container grid">
+          <div class="about__data">
+            <h2 class="section__title about__title">
+              Sobre Mi
+              <br />
+              Eduardo
+            </h2>
+            <p class="about__description">
+              Ingeniero de Sistemas con experiencia en la gestión y desarrollo
+              de proyectos tecnológicos, orientado a resultados y a la
+              optimización de procesos organizacionales. Mi enfoque se centra en
+              aplicar conocimientos técnicos y metodológicos para liderar
+              iniciativas que demanden planificación estratégica, innovación y
+              trabajo colaborativo.
+            </p>
+            <a href="#" class="button"> Saber más</a>
+          </div>
+
+          <img
+            src="assets/img/IMG_20250417_223328.jpg"
+            alt=""
+            class="about__img"
+          />
+        </div>
+      </section>
+      <!--Truco o trato-->
+      <section class="section trick" id="trick">
+        <h2 class="section__title">Herramientas</h2>
+
+        <div class="trick__container container grid">
+          <div class="trick__content">
+            <img src="assets/img/icon-css.png" alt="" class="trick__img" />
+            <h3 class="trick__title">CSS 3</h3>
+            <span class="trick__subtitle"></span>
+            <span class="trick__price"></span>
+            <button class="button trick__button">
+              <i class="bx bx-book-bookmark trick__icon"></i>
+            </button>
+          </div>
+
+          <div class="trick__content">
+            <img
+              src="assets/img/icon-github-hab.png"
+              alt=""
+              class="trick__img"
+            />
+            <h3 class="trick__title">Github</h3>
+            <span class="trick__subtitle"></span>
+            <span class="trick__price"></span>
+            <button class="button trick__button">
+              <i class="bx bx-book-bookmark trick__icon"></i>
+            </button>
+          </div>
+
+          <div class="trick__content">
+            <img src="assets/img/icon-html.png" alt="" class="trick__img" />
+            <h3 class="trick__title">HTML 5</h3>
+            <span class="trick__subtitle"></span>
+            <span class="trick__price"></span>
+            <button class="button trick__button">
+              <i class="bx bx-book-bookmark trick__icon"></i>
+            </button>
+          </div>
+
+          <div class="trick__content">
+            <img src="assets/img/icon-js.png" alt="" class="trick__img" />
+            <h3 class="trick__title">JavaScript</h3>
+            <span class="trick__subtitle"></span>
+            <span class="trick__price"></span>
+            <button class="button trick__button">
+              <i class="bx bx-book-bookmark trick__icon"></i>
+            </button>
+          </div>
+
+          <div class="trick__content">
+            <img src="assets/img/icon-python.png" alt="" class="trick__img" />
+            <h3 class="trick__title">Python</h3>
+            <span class="trick__subtitle"></span>
+            <span class="trick__price"></span>
+            <button class="button trick__button">
+              <i class="bx bx-book-bookmark trick__icon"></i>
+            </button>
+          </div>
+
+          <div class="trick__content">
+            <img src="assets/img/icon-git.png" alt="" class="trick__img" />
+            <h3 class="trick__title">Git</h3>
+            <span class="trick__subtitle"></span>
+            <span class="trick__price"></span>
+            <button class="button trick__button">
+              <i class="bx bx-book-bookmark trick__icon"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!--Descuentos-->
+      <section class="section discount">
+        <div class="discount__container container grid">
+          <div class="discount__data">
+            <h2 class="discount__title">
+              Recursos Digitales Gratuitos <br />
+
+              disponibles para estudiantes de Sistemas
+            </h2>
+            <a href="datos/index.html" class="button">Explorar ahora</a>
+          </div>
+
+          <img src="assets/img/ingsisite.jpg" alt="" class="discount__img" />
+        </div>
+      </section>
+      <!--Nuevos items-->
+      <section class="section new" id="new">
+        <h2 class="section__title">Recursos más solicitados</h2>
+
+        <div class="new__container container">
+          <div class="swiper new-swiper">
+            <div class="swiper-wrapper">
+              <div class="new__content swiper-slide">
+                <div class="new__tag">Nuevo</div>
+                <img
+                  src="assets/img/Curso de Python.jpg"
+                  alt="Curso de Python"
+                  class="new__img"
+                />
+                <h3 class="new__title">Curso de Python</h3>
+                <span class="new__subtitle">Programación</span>
+
+                <div class="new__details">
+                  <span class="new__info">Nivel: Básico</span>
+                  <span class="new__info">Duración: 6 semanas</span>
+                </div>
+
+                <button class="button new__button">
+                  <i class="bx bx-play-circle new__icon"></i>
+                </button>
+              </div>
+
+              <div class="new__content swiper-slide">
+                <div class="new__tag">Nuevo</div>
+                <img
+                  src="assets/img/Manual de Redes.png"
+                  alt="Manual de Redes"
+                  class="new__img"
+                />
+                <h3 class="new__title">Manual de Redes</h3>
+                <span class="new__subtitle">Infraestructura</span>
+
+                <div class="new__details">
+                  <span class="new__info">Formato: PDF</span>
+                  <span class="new__info">Páginas: 120</span>
+                </div>
+
+                <button class="button new__button">
+                  <i class="bx bx-book-open new__icon"></i>
+                </button>
+              </div>
+
+              <div class="new__content swiper-slide">
+                <div class="new__tag">Nuevo</div>
+                <img
+                  src="assets/img/Herramienta SQL.jpg"
+                  alt="Herramienta SQL"
+                  class="new__img"
+                />
+                <h3 class="new__title">Herramienta SQL</h3>
+                <span class="new__subtitle">Base de Datos</span>
+
+                <div class="new__details">
+                  <span class="new__info">Versión: 2.1</span>
+                  <span class="new__info">Licencia: Libre</span>
+                </div>
+
+                <button class="button new__button">
+                  <i class="bx bx-download new__icon"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Suscribirse -->
+<section class="section new" id="regis">
+  <!-- Título principal fuera del contenedor -->
+  <h2 class="section__title">Registrar</h2>
+
+  <div class="newsletter__container container">
+    <p class="newsletter__description">
+      Por tu registro obtendrás una promoción por unirte a la comunidad
+    </p>
+
+    <form action="" class="newsletter__form">
+      <input
+        type="email"
+        placeholder="Introduce tu correo"
+        class="newsletter__input"
+        required
+      />
+      <button class="button" type="submit">Suscríbete</button>
+    </form>
+  </div>
+</section>
+    </main>
+    <!--Pie de pagina-->
+    <footer class="footer section">
+      <div class="footer__container container grid">
+        <div class="footer__content">
+          <a href="#" class="footer__logo">
+            <img src="assets/img/logo.png" alt="" class="footer__logo-img" />
+            ARQUITECTURA DE SOFTWARE
+          </a>
+
+          <p class="footer__description">
+            Pagina mundial de <br />
+            ventas en linea
+          </p>
+
+          <div class="footer__social">
+            <a
+              href="https://www.facebook.com/"
+              target="_blank"
+              class="footer__social-link"
+            >
+              <i class="bx bxl-facebook"></i>
+            </a>
+            <a
+              href="https://www.instagram.com/"
+              target="_blank"
+              class="footer__social-link"
+            >
+              <i class="bx bxl-instagram-alt"></i>
+            </a>
+            <a
+              href="https://twitter.com/"
+              target="_blank"
+              class="footer__social-link"
+            >
+              <i class="bx bxl-twitter"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__content">
+          <h3 class="footer__title">Sobre</h3>
+
+          <ul class="footer__links">
+            <li>
+              <a href="#" class="footer__link">Nosotros</a>
+            </li>
+            <li>
+              <a href="#" class="footer__link">Inciativa</a>
+            </li>
+            <li>
+              <a href="#" class="footer__link">Directivos</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__content">
+          <h3 class="footer__title">Servivos</h3>
+
+          <ul class="footer__links">
+            <li>
+              <a href="#" class="footer__link">Ventas</a>
+            </li>
+            <li>
+              <a href="#" class="footer__link">Productos</a>
+            </li>
+            <li>
+              <a href="#" class="footer__link">Categorias</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__content">
+          <h3 class="footer__title">Nuestra Empresa</h3>
+
+          <ul class="footer__links">
+            <li>
+              <a href="#" class="footer__link">Aquienes Somos</a>
+            </li>
+            <li>
+              <a href="#" class="footer__link">Donde Estamos</a>
+            </li>
+            <li>
+              <a href="#" class="footer__link">Nuestra Historia</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <span class="footer__copy"
+        >&#169; Gombal23||David Eduardo Palomino Meza</span
+      >
+    </footer>
+    <!-- #endregion -->
+    <a href="#" class="scrollup" id="scroll-up">
+      <i class="bx bx-up-arrow-alt scrollup__icon"></i>
+    </a>
+
+    <!--Scroll para que se revelen los elementos de forma suave-->
+    <script src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"></script>
+
+    <!--Deslizar elementos en una lista-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+
+    <script src="./assets/js/main.js"></script>
+    <script src="./assets/js/script.js"></script>
+  </body>
+</html>
