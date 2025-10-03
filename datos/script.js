@@ -306,3 +306,5 @@ async function cargarTodo() {
 }
 
 window.addEventListener("DOMContentLoaded", cargarTodo);
+
+

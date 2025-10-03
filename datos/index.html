@@ -7,9 +7,8 @@
   <title>ARQ Software - Repositorio</title>
 
   <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="/assets/css/styles.css" />
   <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
-  <link rel="shortcut icon" href="/assets/img/login.jpg" type="image/x-icon" />
+  <link rel="shortcut icon" href="img/login.jpg" type="image/x-icon" />
   <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
@@ -17,7 +16,7 @@
 <body>
   <!-- HEADER -->
   <header>
-        <a href="/index.html" class="nav__logo">
+            <a href="/index.html" class="nav__logo">
           <img
             src="img/LogoUpla2-DdpDj6DU.png"
             alt=""
@@ -25,24 +24,24 @@
           />
           David E. Palomino Meza
         </a>
+  
     <nav class="navigation">
       <a href="#menu">Acerca</a>
-      <a href="#unidades">Semanas</a>
+      <a href="#unidad">Semanas</a>
       <a href="#regis">Registrar</a>
       <button type="button" class="btnlogin-popup">Iniciar</button>
     </nav>
   </header>
 
   <main>
-    <!--Categirias-->
-      <section class="section category" id="menu">
-        <h2 class="section__title">Áreas de Ingeniería de Sistemas<br />
-        </h2>
+    <!-- ACERCA -->
+  <section class="section category" id="menu">
+        <h2 class="section__title">Áreas de Ingeniería de Sistemas</h2>
 
         <div class="category__container container grid">
           <div class="category__data">
             <img
-              src="/assets/img/Desarrollo de Software.png"
+              src="img/Desarrollo de Software.png"
               alt=""
               class="category__img"
             />
@@ -54,7 +53,7 @@
 
           <div class="category__data">
             <img
-              src="/assets/img/Redes y Comunicaciones.jpg"
+              src="img/Redes y Comunicaciones.jpg"
               alt=""
               class="category__img"
             />
@@ -66,7 +65,7 @@
 
           <div class="category__data">
             <img
-              src="/assets/img/Base de Datos.png"
+              src="img/Base de Datos.png"
               alt=""
               class="category__img"
             />
@@ -79,76 +78,22 @@
       </section>
 
     <!-- SOLO UNIDADES / SEMANAS -->
-<section class="section new" id="unidades">
-  <!-- Título principal fuera del contenedor -->
-  <h2 class="section__title">Unidades y semanas</h2>
-</section>
-
-    <section class="section box">
+     <section class="section category" id="unidad">
+      <h2 class="section__title">Unidades y Semanas</h2>
       
+      <p class="muted">El cliente ve todo el contenido. Si una semana no tiene archivos, se mostrará un aviso.</p>
+     </section>
+    
+    <section id="unidades" class="section box">
       <div id="accordionUnidades" class="accordion"></div>
     </section>
-  </main>
 
-  <!-- LOGIN -->
-  <div class="wrapper">
-    <span class="icon-close"><ion-icon name="close"></ion-icon></span>
-    <div class="form-box login">
-      <h2>Login</h2>
-      <form id="loginForm">
-        <div class="input-box">
-          <span class="icon"><ion-icon name="mail"></ion-icon></span>
-          <input type="email" required />
-          <label>Email</label>
-        </div>
-        <div class="input-box">
-          <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
-          <input type="password" required />
-          <label>Contraseña</label>
-        </div>
-        <button type="submit" class="btn">Iniciar</button>
-        <div class="login-register">
-            <p>
-              ¿No tienes cuenta? <a href="#" class="register-link">Registrar</a>
-            </p>
-          </div>
-      </form>
-    </div>
-  </div>
 
-  <!-- Register -->
-      <div class="form-box register">
-        <h2>Registro</h2>
-        <form action="#">
-          <div class="input-box">
-            <span class="icon"><ion-icon name="person"></ion-icon></span>
-            <input type="text" required /> <label>Usuario</label>
-          </div>
-          <div class="input-box">
-            <span class="icon"><ion-icon name="mail"></ion-icon></span>
-            <input type="email" required /> <label>Email</label>
-          </div>
-          <div class="input-box">
-            <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
-            <input type="password" required /> <label>Contraseña</label>
-          </div>
-          <div class="remember-forgot">
-            <label
-              ><input type="checkbox" required /> Acepto términos y
-              condiciones</label
-            >
-          </div>
-          <button type="submit" class="btn">Registrar</button>
-          <div class="login-register">
-            <p>¿Ya tienes cuenta? <a href="#" class="login-link">Login</a></p>
-          </div>
-        </form>
-      </div>
-
-      <!-- Suscribirse -->
-<section class="section new" id="regis">
+    <section class="section new" id="regis">
   <!-- Título principal fuera del contenedor -->
-  <h2 class="section__title">Registrar</h2>
+   <br>
+   <br>
+  <h2 class="section__title" id="regis">Registrar</h2>
 
   <div class="newsletter__container container">
     <p class="newsletter__description">
@@ -166,13 +111,12 @@
     </form>
   </div>
 </section>
-    </main>
-    <!--Pie de pagina-->
+
+          <!--Pie de pagina-->
     <footer class="footer section">
       <div class="footer__container container grid">
         <div class="footer__content">
           <a href="#" class="footer__logo">
-            <img src="assets/img/logo.png" alt="" class="footer__logo-img" />
             ARQUITECTURA DE SOFTWARE
           </a>
 
@@ -211,13 +155,13 @@
 
           <ul class="footer__links">
             <li>
-              <a href="#" class="footer__link">Nosotros</a>
+              <a href="/index.html" class="footer__link">Nosotros</a>
             </li>
             <li>
-              <a href="#" class="footer__link">Inciativa</a>
+              <a href="/index.html" class="footer__link">Inciativa</a>
             </li>
             <li>
-              <a href="#" class="footer__link">Directivos</a>
+              <a href="/index.html" class="footer__link">Directivos</a>
             </li>
           </ul>
         </div>
@@ -227,13 +171,13 @@
 
           <ul class="footer__links">
             <li>
-              <a href="#" class="footer__link">Ventas</a>
+              <a href="/index.html" class="footer__link">Ventas</a>
             </li>
             <li>
-              <a href="#" class="footer__link">Productos</a>
+              <a href="/index.html" class="footer__link">Productos</a>
             </li>
             <li>
-              <a href="#" class="footer__link">Categorias</a>
+              <a href="/index.html" class="footer__link">Categorias</a>
             </li>
           </ul>
         </div>
@@ -243,26 +187,88 @@
 
           <ul class="footer__links">
             <li>
-              <a href="#" class="footer__link">Aquienes Somos</a>
+              <a href="/index.html" class="footer__link">Aquienes Somos</a>
             </li>
             <li>
-              <a href="#" class="footer__link">Donde Estamos</a>
+              <a href="/index.html" class="footer__link">Donde Estamos</a>
             </li>
             <li>
-              <a href="#" class="footer__link">Nuestra Historia</a>
+              <a href="/index.html" class="footer__link">Nuestra Historia</a>
             </li>
           </ul>
         </div>
       </div>
 
       <span class="footer__copy"
-        >&#169; Gombal23||David Eduardo Palomino Meza</span
-      >
+        >&#169; Gombal23||David Eduardo Palomino Meza</span>
     </footer>
-    <!-- #endregion -->
-    <a href="#" class="scrollup" id="scroll-up">
-      <i class="bx bx-up-arrow-alt scrollup__icon"></i>
-    </a>
+
+  </main>
+
+<!-- LOGIN -->
+<div class="wrapper" id="loginWrapper" style="display: block;">
+  <span class="icon-close" id="closeLogin"><ion-icon name="close"></ion-icon></span>
+  <div class="form-box login">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <div class="input-box">
+        <span class="icon"><ion-icon name="mail"></ion-icon></span>
+        <input type="email" required />
+        <label>Email</label>
+      </div>
+      <div class="input-box">
+        <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+        <input type="password" required />
+        <label>Contraseña</label>
+      </div>
+      <button type="submit" class="btn">Iniciar</button>
+
+      <div class="login-register">
+        <p>¿No tienes cuenta? 
+          <a href="#registerWrapper" id="toRegister">Regístrate</a>
+        </p>
+      </div>
+    </form>
+  </div>
+</div>
+  
+<!-- REGISTER -->
+<div class="wrapper" id="registerWrapper" style="display: none;">
+  <span class="icon-close" id="closeRegister"><ion-icon name="close"></ion-icon></span>
+  <div class="form-box register">
+    <h2>Registro</h2>
+    <form id="registerForm">
+      <div class="input-box">
+        <span class="icon"><ion-icon name="person"></ion-icon></span>
+        <input type="text" required />
+        <label>Nombre Completo</label>
+      </div>
+      <div class="input-box">
+        <span class="icon"><ion-icon name="mail"></ion-icon></span>
+        <input type="email" required />
+        <label>Email</label>
+      </div>
+      <div class="input-box">
+        <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+        <input type="password" required />
+        <label>Contraseña</label>
+      </div>
+      <div class="input-box">
+        <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+        <input type="password" required />
+        <label>Confirmar Contraseña</label>
+      </div>
+      <button type="submit" class="btn">Registrarse</button>
+
+      <div class="login-register">
+        <p>¿Ya tienes cuenta? 
+          <a href="#" id="toLogin">Inicia sesión</a>
+        </p>
+      </div>
+    </form>
+  </div>
+</div>
+
   <!-- Scripts -->
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -273,4 +279,3 @@
   <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </body>
 </html>
-
