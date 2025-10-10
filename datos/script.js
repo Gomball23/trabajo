@@ -308,3 +308,72 @@ async function cargarTodo() {
 window.addEventListener("DOMContentLoaded", cargarTodo);
 
 
+// ===== POPUP REGISTRO =====
+const registerModal = document.getElementById('registerModal');
+const registerClose = document.getElementById('registerClose');
+const toRegister = document.getElementById('toRegister'); // desde login
+const toLogin = document.getElementById('toLogin'); // volver a login
+
+// Asumo que loginWrapper ya está definido
+// const loginWrapper = document.getElementById('loginWrapper');
+
+// === Abrir modal registro desde login ===
+toRegister.addEventListener('click', (e) => {
+  e.preventDefault();
+  loginWrapper.classList.remove('active-popup');
+  loginWrapper.style.display = 'none';
+  registerModal.style.display = 'block';
+  setTimeout(() => registerModal.classList.add('active'), 10);
+});
+
+// === Cerrar modal registro ===
+registerClose.addEventListener('click', () => {
+  registerModal.classList.remove('active');
+  setTimeout(() => registerModal.style.display = 'none', 300);
+});
+
+// === Volver a login desde registro ===
+toLogin.addEventListener('click', (e) => {
+  e.preventDefault();
+  registerModal.classList.remove('active');
+  setTimeout(() => registerModal.style.display = 'none', 300);
+  loginWrapper.style.display = 'block';
+  setTimeout(() => loginWrapper.classList.add('active-popup'), 10);
+});
+
+// ===== FORMULARIO DE REGISTRO EN SUPABASE =====
+const registerForm = document.getElementById('registerForm');
+
+registerForm.addEventListener('submit', async (e) => {
+  e.preventDefault();
+
+  const [nameEl, emailEl, passEl, confirmEl] = registerForm.querySelectorAll('input');
+
+  if (passEl.value !== confirmEl.value) {
+    return Swal.fire('Error', 'Las contraseñas no coinciden', 'warning');
+  }
+
+  // Crear usuario en Supabase
+  const { data, error } = await supabase.auth.signUp({
+    email: emailEl.value,
+    password: passEl.value,
+    options: {
+      data: {
+        full_name: nameEl.value
+      }
+    }
+  });
+
+  if (error) {
+    return Swal.fire('Error', error.message, 'error');
+  }
+
+  Swal.fire('Éxito', 'Usuario registrado correctamente. Revisa tu correo para confirmar.', 'success');
+
+  // Limpiar formulario y volver a login
+  registerForm.reset();
+  registerModal.classList.remove('active');
+  setTimeout(() => registerModal.style.display = 'none', 300);
+  loginWrapper.style.display = 'block';
+  setTimeout(() => loginWrapper.classList.add('active-popup'), 10);
+});

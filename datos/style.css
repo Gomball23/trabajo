@@ -1209,3 +1209,135 @@ main {
     width: 100%;
   }
 }
+
+
+/* ===== MODAL REGISTRO ===== */
+.register-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  width: 400px;
+  max-width: 90%;
+  background: rgba(255, 255, 255, 0.2); /* color del login */
+  border-radius: 20px;
+  backdrop-filter: blur(20px); /* igual que login */
+  box-shadow: 0 0 30px rgba(0,0,0,0.5);
+  transition: transform 0.4s ease;
+  z-index: 1001;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.register-modal.active {
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.register-box {
+  display: block;
+  width: 100%;
+
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  box-sizing: border-box;
+}
+
+.register-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 40px;
+  height: 40px;
+  background: #162938; /* color del login */
+  color: #fff;
+  font-size: 1.8em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom-left-radius: 15px;
+  cursor: pointer;
+}
+
+.register-box h2 {
+  text-align: center;
+  color: #162938; /* color del login */
+  margin-bottom: 20px;
+}
+
+.register-input {
+  position: relative;
+  margin: 20px 0; /* espacio entre inputs */
+}
+
+.register-input input {
+  width: 100%;
+  padding: 12px 35px 12px 10px;
+  border: 2px solid #162938;
+  border-radius: 5px;
+  outline: none;
+  background: transparent;
+  color: #162938;
+  font-size: 1em;
+}
+
+.register-input input::placeholder {
+  color: #162938;
+  opacity: 0.7; /* opcional: un poco transparente */
+} 
+
+.register-input label {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  background: transparent; /* no tapa el input */
+  padding: 0 5px;
+  font-size: 0.9em;
+  color: #162938;
+  pointer-events: none; /* no bloquea el input */
+  transition: 0.3s ease all;
+}
+
+/* Cuando el input está enfocado o tiene contenido */
+.register-input input:focus + label,
+.register-input input:not(:placeholder-shown) + label {
+  top: -10px;       /* sube el label */
+  font-size: 0.75em; /* más pequeño */
+  color: #162938;    /* color puede cambiar si quieres */
+}
+
+.register-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #162938; /* color del login */
+}
+
+.register-btn {
+  width: 100%;
+  padding: 12px;
+  background: #162938; /* color del login */
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 1em;
+}
+
+.register-btn:hover {
+  filter: brightness(1.1);
+}
+
+.register-login-link {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.register-login-link a {
+  color: #162938; /* color del login */
+  text-decoration: none;
+  font-weight: bold;
+}
